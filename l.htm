@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Papucalipsis - Inicio de sesion</title>
+  <style>
+    body { font-family: system-ui, sans-serif; background: #1e1e1e; color: #eee;
+           display: flex; align-items: center; justify-content: center; height: 100vh; margin: 0; }
+    .box { max-width: 560px; padding: 28px 32px; background: #2a2a2a; border-radius: 12px; }
+    h1 { font-size: 22px; margin-top: 0; }
+    code { background: #111; padding: 2px 6px; border-radius: 4px; }
+    button { margin-top: 14px; padding: 10px 16px; font-size: 15px; border: 0; border-radius: 8px;
+             background: #4caf50; color: #fff; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>Inicio de sesion completado</h1>
+    <p>Ya estas autenticado. Volve al launcher: si te pide una URL, copia la direccion completa de
+       esta pagina y pegala ahi.</p>
+    <button onclick="navigator.clipboard.writeText(location.href);this.textContent='Copiado'">
+      Copiar esta URL
+    </button>
+  </div>
+</body>
+</html>
