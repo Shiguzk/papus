@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://shiguzk.github.io/papus/</id>
+    <title>Papucalipsis</title>
+    <updated>2026-12-10T16:00:00.000Z</updated>
+    <generator>Papus</generator>
+    <link rel="self" href="https://shiguzk.github.io/papus/feed.xml"/>
+    <subtitle>Novedades del servidor Papucalipsis</subtitle>
+    <logo>https://shiguzk.github.io/papus/icon.png</logo>
+    <rights>GPL-3.0</rights>
+    <entry>
+        <title type="html"><![CDATA[Bienvenido a Papucalipsis]]></title>
+        <id>https://shiguzk.github.io/papus/#bienvenido</id>
+        <link href="https://shiguzk.github.io/papus/"/>
+        <updated>2026-12-10T16:00:00.000Z</updated>
+        <content type="html"><![CDATA[
+            <p>Ya esta disponible el launcher propio del servidor.</p>
+            <p>Abri <b>PapucalipsisLauncher.exe</b>, agrega tu cuenta (Microsoft o una cuenta
+            offline con tu nick) y apreta <b>Launch</b>: sincroniza mods y configs solo y entra al
+            servidor.</p>
+            <p>Recorda que tu nick tiene que estar en la whitelist. Si necesitas acceso,
+            pediselo a un admin.</p>
+        ]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Actualizaciones automaticas]]></title>
+        <id>https://shiguzk.github.io/papus/#actualizaciones</id>
+        <link href="https://shiguzk.github.io/papus/"/>
+        <updated>2026-12-10T15:00:00.000Z</updated>
+        <content type="html"><![CDATA[
+            <p>Los mods, configs y teclas se actualizan solos cada vez que apretas Launch.</p>
+            <p>El launcher tambien se actualiza solo. Si algo falla, se abre la version que ya
+            tenes.</p>
+        ]]></content>
+    </entry>
+</feed>
