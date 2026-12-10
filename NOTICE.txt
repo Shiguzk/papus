@@ -1,0 +1,29 @@
+Papucalipsis Launcher
+=====================
+
+Este launcher es una VERSION MODIFICADA de PineconeMC / ElyPrismLauncher / Prism Launcher,
+distribuida bajo los terminos de la GNU General Public License version 3 (ver LICENSE).
+
+Copyright (C) 2022-2026 PineconeMC Contributors
+Copyright (C) 2022-2026 Prism Launcher Contributors
+Copyright (C) 2021-2022 PolyMC Contributors
+Copyright (C) 2012-2021 MultiMC Contributors
+Modificaciones de esta version: Papus Team, 2026.
+
+Modificaciones realizadas
+-------------------------
+- Nombre, icono y textos de marca propios.
+- Client ID de OAuth de Microsoft propio.
+- Empaquetado portable con JRE incluido, tema propio y auto-actualizador.
+
+Codigo fuente
+-------------
+- Upstream: https://github.com/ElyPrismLauncher/Launcher (release 11.1.2)
+- Parches de esta version: se publican junto con el launcher (scripts de build y parcheo).
+
+Componentes de terceros incluidos
+---------------------------------
+- Eclipse Temurin JRE 21 (GPLv2 con Classpath Exception). Avisos en jre\legal.
+- Qt 6 (LGPLv3) - https://www.qt.io
+- packwiz-installer y packwiz-installer-bootstrap (MIT) - https://github.com/packwiz
+- Prism/MultiMC launcher (GPLv3) - https://github.com/ElyPrismLauncher/Launcher

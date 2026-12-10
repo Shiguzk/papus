@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Papucalipsis - Noticias</title>
+    <link>https://github.com/Shiguzk/papus</link>
+    <description>Novedades del servidor Papucalipsis</description>
+    <language>es</language>
+    <lastBuildDate>Thu, 10 Dec 2026 16:00:00 GMT</lastBuildDate>
+
+    <item>
+      <title>Bienvenido a Papucalipsis</title>
+      <link>https://github.com/Shiguzk/papus</link>
+      <guid isPermaLink="false">papus-001</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description><![CDATA[
+        <p>Ya esta disponible el launcher propio del servidor.</p>
+        <p>Abrilo con <b>PapucalipsisLauncher.exe</b>, agrega tu cuenta (Microsoft o una cuenta
+        offline con tu nick) y apreta <b>Launch</b>: sincroniza mods y configs solo y entra al
+        servidor.</p>
+        <p>Recorda que tu nick tiene que estar en la whitelist. Si necesitas acceso, pediselo a
+        un admin.</p>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Actualizaciones automaticas</title>
+      <link>https://github.com/Shiguzk/papus</link>
+      <guid isPermaLink="false">papus-002</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <description><![CDATA[
+        <p>Los mods, configs y teclas se actualizan solos cada vez que apretas Launch.</p>
+        <p>El launcher tambien se actualiza solo. Si algo falla, se abre la version que ya tenes.</p>
+      ]]></description>
+    </item>
+  </channel>
+</rss>
